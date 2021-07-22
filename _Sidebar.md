@@ -2,6 +2,7 @@
 - [Home](https://github.com/Xemorr/SkillsLibrary/wiki)
 # Conditions
 - [What are Conditions?](https://github.com/Xemorr/SkillsLibrary/wiki/Conditions)
+- [NOT](https://github.com/Xemorr/SkillsLibrary/wiki/Not-Condition)
 - [Weather](https://github.com/Xemorr/SkillsLibrary/wiki/Weather-Condition)
 # Effects
 - [What are Effects?](https://github.com/Xemorr/SkillsLibrary/wiki/Effects)
