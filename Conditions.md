@@ -2,7 +2,7 @@
 
 Conditions are fairly self-explanatory, they allow you to ensure certain criteria has been met before doing an effect. There can be multiple conditions for any single skill.
 
-In order to use conditions, you add a conditions block inside the skill. Here is the most simple condition use case.
+In order to use conditions, you (typically, may vary with implementations) add a conditions block inside of the trigger. Here is the most simple condition use case.
 ```
 conditions:
   a_condition_name_of_your_choosing:
