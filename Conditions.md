@@ -9,4 +9,6 @@ conditions:
     type: WEATHER
     mode: SELF
 ```
-This example would make the skill only happen when it is raining. The mode "SELF" part tells the plugin to check the weather of the world of the person using the Skill. If you had mode set to OTHER or BLOCK, then it would check the weather of the other entity / block being targeted.
+This is an example of the Weather Condition (you can tell it's the weather condition due to type: WEATHER) and this would make the skill only happen when it is raining. The mode "SELF" part tells the plugin to check the weather of the world of the person using the Skill. If you had mode set to OTHER or BLOCK, then it would check the weather of the other entity / block being targeted.
+
+Not all conditions are this simple though, some conditions will have additional parameters! In order to find out what parameters each condition needs, check their individual conditions page.
