@@ -12,6 +12,7 @@
 * TARGET
 * ENTERVEHICLE
 * EXITVEHICLE
+* VEHICLE (Deprecated, may be removed at any time, please use ENTERVEHICLE instead)
 * PLAYERJOIN
 * PLAYERQUIT
 * COMBAT
