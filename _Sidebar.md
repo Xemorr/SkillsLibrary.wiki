@@ -11,3 +11,4 @@
 - [Lunge](https://github.com/Xemorr/SkillsLibrary/wiki/Lunge-Effect)
 # Triggers
 - [What are Triggers?](https://github.com/Xemorr/SkillsLibrary/wiki/Triggers)
+- [List of all Triggers](https://github.com/Xemorr/SkillsLibrary/wiki/List-of-Triggers)
