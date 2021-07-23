@@ -1,5 +1,6 @@
 # List of Triggers
 
+* DAMAGED
 * DAMAGEDENTITY
 * DAMAGEDBYENTITY
 * SNEAK
