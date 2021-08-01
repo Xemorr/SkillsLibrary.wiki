@@ -12,6 +12,7 @@
 - [What are Wrapper Effects?](https://github.com/Xemorr/SkillsLibrary/wiki/Wrapper-Effects)
 - [List of all Effects](https://github.com/Xemorr/SkillsLibrary/wiki/List-of-Effects)
 - [Lunge](https://github.com/Xemorr/SkillsLibrary/wiki/Lunge-Effect)
+- [Block Entity](https://github.com/Xemorr/SkillsLibrary/wiki/Block-Entity-Effect)
 # Triggers
 - [What are Triggers?](https://github.com/Xemorr/SkillsLibrary/wiki/Triggers)
 - [List of all Triggers](https://github.com/Xemorr/SkillsLibrary/wiki/List-of-Triggers)
