@@ -6,6 +6,7 @@
 - [NOT](https://github.com/Xemorr/SkillsLibrary/wiki/Not-Condition)
 - [Weather](https://github.com/Xemorr/SkillsLibrary/wiki/Weather-Condition)
 - [Tamed](https://github.com/Xemorr/SkillsLibrary/wiki/Tamed-Condition)
+- [Height](https://github.com/Xemorr/SkillsLibrary/wiki/Height-Condition)
 # Effects
 - [What are Effects?](https://github.com/Xemorr/SkillsLibrary/wiki/Effects)
 - [What are Wrapper Effects?](https://github.com/Xemorr/SkillsLibrary/wiki/Wrapper-Effects)
