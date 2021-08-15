@@ -17,3 +17,4 @@
 * INBLOCK
 * WORLD
 * TAMED
+* ITEM
