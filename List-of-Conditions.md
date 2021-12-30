@@ -18,3 +18,5 @@
 * WORLD
 * TAMED
 * ITEM
+* OR
+* VISIBILITY
