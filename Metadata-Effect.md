@@ -13,7 +13,7 @@ MetadataEffect:
 
 The above example sets the metadata value "yourVariableName" equal to 1.0. This metadata is stored on the entity that had the effect called on them. 
 
-```
+```yaml
 MetadataEffectTwo:
   type: METADATA
   mode: OTHER
