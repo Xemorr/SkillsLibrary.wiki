@@ -1,6 +1,6 @@
 # Metadata Effect
 
-The metadata effect is a type of (ModifyEffect)[https://github.com/Xemorr/SkillsLibrary/wiki/Modify-Effects]. This means it inherits all of the parameters of a modify effect, it also has a parameter called "variable" which is the unique variable name.
+The metadata effect is a type of [ModifyEffect](https://github.com/Xemorr/SkillsLibrary/wiki/Modify-Effects). This means it inherits all of the parameters of a modify effect, it also has a parameter called "variable" which is the unique variable name.
 
 ```yaml
 MetadataEffect:
