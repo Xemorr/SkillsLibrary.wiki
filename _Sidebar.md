@@ -7,6 +7,7 @@
 - [Weather](https://github.com/Xemorr/SkillsLibrary/wiki/Weather-Condition)
 - [Tamed](https://github.com/Xemorr/SkillsLibrary/wiki/Tamed-Condition)
 - [Height](https://github.com/Xemorr/SkillsLibrary/wiki/Height-Condition)
+- [Metadata](https://github.com/Xemorr/SkillsLibrary/wiki/Metadata-Condition)
 # Effects
 - [What are Effects?](https://github.com/Xemorr/SkillsLibrary/wiki/Effects)
 - [What are Wrapper Effects?](https://github.com/Xemorr/SkillsLibrary/wiki/Wrapper-Effects)
