@@ -14,7 +14,7 @@
 - [List of all Effects](https://github.com/Xemorr/SkillsLibrary/wiki/List-of-Effects)
 - [Modify Effects](https://github.com/Xemorr/SkillsLibrary/wiki/Modify-Effects)
 - [Lunge Effect](https://github.com/Xemorr/SkillsLibrary/wiki/Lunge-Effect)
-- [Block Entity](https://github.com/Xemorr/SkillsLibrary/wiki/Block-Entity-Effect)
+- [Block Entity Effect](https://github.com/Xemorr/SkillsLibrary/wiki/Block-Entity-Effect)
 - [Metadata Effect](https://github.com/Xemorr/SkillsLibrary/wiki/Metadata-Effect)
 # Triggers
 - [What are Triggers?](https://github.com/Xemorr/SkillsLibrary/wiki/Triggers)
