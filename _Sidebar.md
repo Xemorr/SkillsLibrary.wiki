@@ -1,5 +1,6 @@
 # Main
 - [Home](https://github.com/Xemorr/SkillsLibrary/wiki)
+- [Item Fields](https://github.com/Xemorr/superheroes/wiki/Item-Configs)
 # Conditions
 - [What are Conditions?](https://github.com/Xemorr/SkillsLibrary/wiki/Conditions)
 - [List of all Conditions](https://github.com/Xemorr/SkillsLibrary/wiki/List-of-Conditions)
