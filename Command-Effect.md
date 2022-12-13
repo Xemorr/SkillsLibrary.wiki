@@ -1,3 +1,6 @@
+# Command Effect 
+Last updated 12/12/2022
+
 The command effect is way of executing commands in an effect. 
 
 Here is an example of the effect
@@ -14,4 +17,3 @@ command:
 
 I intend to create an OP executor at some point, however, have not found a good way of implementing this yet!
 
-Last updated 12/12/2022
