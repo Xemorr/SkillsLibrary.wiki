@@ -1,5 +1,7 @@
 # List of Conditions
 
+Last updated 29/12/2022
+
 * HEALTH
 * CHANCE
 * COOLDOWN
