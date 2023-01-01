@@ -9,6 +9,7 @@
 - [Tamed Condition](https://github.com/Xemorr/SkillsLibrary/wiki/Tamed-Condition)
 - [Height Condition](https://github.com/Xemorr/SkillsLibrary/wiki/Height-Condition)
 - [Metadata Condition](https://github.com/Xemorr/SkillsLibrary/wiki/Metadata-Condition)
+- [Shielded Condition](https://github.com/Xemorr/SkillsLibrary/wiki/Shielded-Condition)
 # Effects
 - [What are Effects?](https://github.com/Xemorr/SkillsLibrary/wiki/Effects)
 - [What are Wrapper Effects?](https://github.com/Xemorr/SkillsLibrary/wiki/Wrapper-Effects)
