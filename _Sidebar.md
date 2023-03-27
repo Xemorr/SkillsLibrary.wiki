@@ -11,6 +11,7 @@
 - [Metadata Condition](https://github.com/Xemorr/SkillsLibrary/wiki/Metadata-Condition)
 - [Shielded Condition](https://github.com/Xemorr/SkillsLibrary/wiki/Shielded-Condition)
 - [Light Condition](https://github.com/Xemorr/SkillsLibrary/wiki/Light-Condition)
+- [Shooter Condition](https://github.com/Xemorr/SkillsLibrary/wiki/Shooter-Condition)
 # Effects
 - [What are Effects?](https://github.com/Xemorr/SkillsLibrary/wiki/Effects)
 - [What are Wrapper Effects?](https://github.com/Xemorr/SkillsLibrary/wiki/Wrapper-Effects)
