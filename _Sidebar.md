@@ -22,6 +22,7 @@
 - [Command Effect](https://github.com/Xemorr/SkillsLibrary/wiki/Command-Effect)
 - [Sound Effect](https://github.com/Xemorr/SkillsLibrary/wiki/Sound-Effect)
 - [Repulse Effect](https://github.com/Xemorr/SkillsLibrary/wiki/Repulse-Effect)
+- [Velocity Effect](https://github.com/Xemorr/SkillsLibrary/wiki/Velocity-Effect)
 # Triggers
 - [What are Triggers?](https://github.com/Xemorr/SkillsLibrary/wiki/Triggers)
 - [List of all Triggers](https://github.com/Xemorr/SkillsLibrary/wiki/List-of-Triggers)
