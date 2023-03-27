@@ -1,6 +1,6 @@
 # Velocity Effect
 
-The velocity effect is a type of (ModifyEffect)[https://github.com/Xemorr/SkillsLibrary/wiki/Modify-Effects], that effects the velocity of the subject. However, as velocity is a vector, it has a component field that used in a manner similar to (swizzling)[https://en.wikipedia.org/wiki/Swizzling_(computer_graphics)]. 
+The velocity effect is a type of [ModifyEffect](https://github.com/Xemorr/SkillsLibrary/wiki/Modify-Effects), that effects the velocity of the subject. However, as velocity is a vector, it has a component field that used in a manner similar to [swizzling](https://en.wikipedia.org/wiki/Swizzling_(computer_graphics)). 
 
 ```yaml
 friction:
