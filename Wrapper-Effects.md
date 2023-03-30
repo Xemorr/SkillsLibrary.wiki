@@ -5,7 +5,7 @@ Wrapper Effects are a type of effect that can execute other effects. Examples in
 These act like their own skills in many ways, and contain a conditions and effects block.
 
 You use these like any other effect at first by including them within an effects block. Here is an example of a wait effect (which is a type of wrapper effect).
-```
+```yaml
 an_effect_name:
   type: WAIT
   delay: 1
