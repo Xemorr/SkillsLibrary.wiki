@@ -18,6 +18,7 @@
 - [What are Wrapper Effects?](https://github.com/Xemorr/SkillsLibrary/wiki/Wrapper-Effects)
 - [List of all Effects](https://github.com/Xemorr/SkillsLibrary/wiki/List-of-Effects)
 - [Modify Effects](https://github.com/Xemorr/SkillsLibrary/wiki/Modify-Effects)
+- [Damage Effect](https://github.com/Xemorr/SkillsLibrary/wiki/Damage-Effect)
 - [Lunge Effect](https://github.com/Xemorr/SkillsLibrary/wiki/Lunge-Effect)
 - [Block Entity Effect](https://github.com/Xemorr/SkillsLibrary/wiki/Block-Entity-Effect)
 - [Metadata Effect](https://github.com/Xemorr/SkillsLibrary/wiki/Metadata-Effect)
