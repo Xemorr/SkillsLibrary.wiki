@@ -1,4 +1,4 @@
-# List of Effects - last updated 12/12/2022 
+# List of Effects - last updated 04/01/2024
 
 * ACTIONBAR
 * AOE
