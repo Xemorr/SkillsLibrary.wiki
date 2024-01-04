@@ -53,3 +53,4 @@
 * VELOCITY
 * WAIT
 * WEB
+# FurnaceBurnTime
