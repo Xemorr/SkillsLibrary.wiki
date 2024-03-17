@@ -1,6 +1,6 @@
 Welcome to the SkillsLibrary wiki!
 
-SkillsLibrary is a versatile library intended for use in highly modular plugins such as my Superheroes2 and EnchantedBosses.
+SkillsLibrary is a versatile library intended for use in highly modular plugins such as my Superheroes, EnchantedBosses. and EnchantedCombat plugins.
 It achieves this by using a trigger-condition-effect methodology, coined by yours truly.
 
 Triggers are like events if you're familiar with programming, and these specify _when_ your conditions and effects should be executed.
