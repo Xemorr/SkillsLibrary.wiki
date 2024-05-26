@@ -14,6 +14,7 @@
 - [Shooter Condition](https://github.com/Xemorr/SkillsLibrary/wiki/Shooter-Condition)
 - [Health Condition](https://github.com/Xemorr/SkillsLibrary/wiki/Health-Condition)
 - [Entity Condition](https://github.com/Xemorr/SkillsLibrary/wiki/Entity-Condition)
+- [Cooldown Condition](https://github.com/Xemorr/SkillsLibrary/wiki/Cooldown-Condition)
 # Effects
 - [What are Effects?](https://github.com/Xemorr/SkillsLibrary/wiki/Effects)
 - [What are Wrapper Effects?](https://github.com/Xemorr/SkillsLibrary/wiki/Wrapper-Effects)
